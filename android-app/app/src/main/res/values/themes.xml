@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QPulseMusic" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/qpulse_obsidian</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.QPulseMusic.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/qpulse_obsidian</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="postSplashScreenTheme">@style/Theme.QPulseMusic</item>
+    </style>
+</resources>
